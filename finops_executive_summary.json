@@ -1,0 +1,50 @@
+{
+  "report_type": "executive_summary",
+  "generated_at": "2026-03-14T14:40:52.701703",
+  "financial_summary": {
+    "total_budgets": 2,
+    "total_spent": 2829.0,
+    "total_limit": 12000,
+    "budgets_exceeding_threshold": 0
+  },
+  "operational_summary": {
+    "total_resources": 4,
+    "by_provider": {
+      "CloudProvider.AWS": 2,
+      "CloudProvider.GCP": 1,
+      "CloudProvider.AZURE": 1
+    },
+    "by_type": {
+      "ResourceType.COMPUTE": 2,
+      "ResourceType.DATABASE": 1,
+      "ResourceType.STORAGE": 1
+    },
+    "by_region": {
+      "us-east-1": 2,
+      "us-central1": 1,
+      "eastus": 1
+    }
+  },
+  "alerts_summary": {
+    "total_unacknowledged": 0,
+    "critical": 0,
+    "warning": 0,
+    "info": 0
+  },
+  "optimization_summary": {
+    "total_recommendations": 5,
+    "by_priority": {
+      "high": 1,
+      "medium": 2,
+      "low": 2
+    },
+    "total_potential_savings": 8868.6,
+    "resources_with_recommendations": 3
+  },
+  "key_metrics": {
+    "avg_budget_utilization": 19.245,
+    "resources_monitored": 3,
+    "active_alerts": 0,
+    "potential_monthly_savings": 8868.6
+  }
+}
